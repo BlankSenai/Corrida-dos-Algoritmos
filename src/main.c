@@ -23,6 +23,7 @@ int main(void) {
     // lista dos algoritmos pra rodar (todo: adicionar outros depois)
     Algoritmo algoritmos[] = {
         {"bubble", bubble_sort},
+        {"selection", selection_sort},
     };
     int n_algoritmos = sizeof(algoritmos) / sizeof(algoritmos[0]);
 
