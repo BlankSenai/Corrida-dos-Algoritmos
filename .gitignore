@@ -1,0 +1,15 @@
+# Binarios e objetos
+*.o
+*.exe
+ordenacao
+ordenacao.exe
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
