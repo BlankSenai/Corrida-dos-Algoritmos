@@ -24,6 +24,7 @@ int main(void) {
     Algoritmo algoritmos[] = {
         {"bubble", bubble_sort},
         {"selection", selection_sort},
+        {"insertion", insertion_sort},
     };
     int n_algoritmos = sizeof(algoritmos) / sizeof(algoritmos[0]);
 
